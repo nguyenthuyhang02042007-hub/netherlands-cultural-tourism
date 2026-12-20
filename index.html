@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hà Lan — Khám phá Văn hóa</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Trang chủ Hà Lan">
+      <span class="brand-mark">NL</span><span data-i18n="brand">Hà Lan Vàng</span>
+    </a>
+    <button class="nav-toggle" aria-label="Mở menu">☰</button>
+    <nav class="nav" aria-label="Điều hướng chính">
+      <a href="#home" data-i18n="navHome">Trang chủ</a>
+      <a href="#history" data-i18n="navHistory">Lịch sử</a>
+      <a href="#highlights" data-i18n="navHighlights">Điểm nổi bật</a>
+      <a href="#food" data-i18n="navFood">Ẩm thực & thủ công</a>
+      <a href="#gallery" data-i18n="navGallery">Thư viện ảnh</a>
+      <a href="#poster" data-i18n="navPoster">Áp phích</a>
+      <a href="#video" data-i18n="navVideo">Video</a>
+      <a href="#games" data-i18n="navGames">Trò chơi</a>
+      <a href="#tour" data-i18n="navTour">Tham quan</a>
+      <a href="#map" data-i18n="navMap">Bản đồ</a>
+      <a href="#presentation" data-i18n="navPresentation">Trình bày</a>
+    </nav>
+    <div class="language-switcher" aria-label="Ngôn ngữ">
+      <button class="lang active" data-lang="vi">VI</button>
+      <button class="lang" data-lang="zh-TW">繁</button>
+      <button class="lang" data-lang="en">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-sky"></div>
+      <div class="windmill"><div class="mill-roof"></div><div class="mill-body"></div><div class="blades"><i></i><i></i><i></i><i></i></div></div>
+      <div class="canal"></div>
+      <div class="hero-content">
+        <p class="eyebrow" data-i18n="heroEyebrow">CHÂU ÂU • DU LỊCH VĂN HÓA</p>
+        <h1 data-i18n="heroTitle">Khám phá Hà Lan</h1>
+        <p data-i18n="heroIntro">Từ kênh đào Amsterdam đến cánh đồng hoa rực rỡ — một hành trình cảm xúc giữa hiện đại và di sản.</p>
+        <a class="cta" href="#highlights" data-i18n="explore">Khám phá ngay ↓</a>
+      </div>
+      <button class="music-toggle" id="musicToggle" aria-label="Bật nhạc">♫ <span data-i18n="musicOff">Bật nhạc</span></button>
+    </section>
+
+    <section id="history" class="section">
+      <div class="section-heading">
+        <p class="kicker" data-i18n="historyKicker">Dấu son hơn 400 năm</p>
+        <h2 data-i18n="historyTitle">Lịch sử Hà Lan</h2>
+      </div>
+      <div class="timeline">
+        <article><b>1581</b><h3 data-i18n="h1581">Cộng hòa Hà Lan</h3><p data-i18n="h1581d">Các tỉnh hợp nhất, mở ra thời kỳ tự do và thương mại.</p></article>
+        <article><b>1602</b><h3 data-i18n="h1602">Công ty Đông Ấn</h3><p data-i18n="h1602d">Amsterdam trở thành trung tâm thương mại toàn cầu.</p></article>
+        <article><b>1940s</b><h3 data-i18n="h1940">Phục hồi sau chiến tranh</h3><p data-i18n="h1940d">Xây dựng lại với tư duy bền vững và đổi mới.</p></article>
+        <article><b>Today</b><h3 data-i18n="hToday">Quốc gia đổi mới</h3><p data-i18n="hTodayd">Trực quan, sáng tạo và sống hòa hợp với nước.</p></article>
+      </div>
+    </section>
+
+    <section id="highlights" class="section peach">
+      <div class="section-heading">
+        <p class="kicker" data-i18n="highlightKicker">Những trải nghiệm khó quên</p>
+        <h2 data-i18n="highlightTitle">Điểm nổi bật</h2>
+      </div>
+      <div class="cards">
+        <article class="card amsterdam"><div class="card-art">🏘️</div><p>01</p><h3 data-i18n="ams">Amsterdam</h3><p data-i18n="amsd">Những con kênh, ngôi nhà hẹp và không gian sáng tạo.</p></article>
+        <article class="card tulip"><div class="card-art">🌷</div><p>02</p><h3 data-i18n="tulip">Keukenhof</h3><p data-i18n="tulipd">Muôn sắc hoa của vùng nông thôn Hà Lan.</p></article>
+        <article class="card windmills"><div class="card-art">⚙️</div><p>03</p><h3 data-i18n="mills">Kinderdijk</h3><p data-i18n="millsd">Di sản cối xay gió UNESCO bên dòng sông.</p></article>
+      </div>
+    </section>
+
+    <section id="food" class="section">
+      <div class="split">
+        <div>
+          <p class="kicker" data-i18n="foodKicker">Vị Hà Lan trong từng chi tiết</p>
+          <h2 data-i18n="foodTitle">Ẩm thực & thủ công mỹ nghệ</h2>
+          <ul class="flavor-list">
+            <li><b>🥞 Stroopwafel</b><span data-i18n="stroop">Bánh waffle caramel ấm áp.</span></li>
+            <li><b>🧀 Gouda</b><span data-i18n="gouda">Phô mai trứ danh, tuổi từ vài tháng đến nhiều năm.</span></li>
+            <li><b>🏺 Delftware</b><span data-i18n="delft">Gốm men trắng xanh với họa tiết thủ công.</span></li>
+            <li><b>🪵 Klompen</b><span data-i18n="klompen">Giày gỗ truyền thống, biểu tượng làng quê.</span></li>
+          </ul>
+        </div>
+        <div class="craft-board">
+          <div class="plate"><span>stroop<br>wafel</span></div>
+          <div class="cheese">CHEESE</div>
+          <div class="tile">♜</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section dark">
+      <div class="section-heading light">
+        <p class="kicker" data-i18n="galleryKicker">Một vùng đất được kể bằng hình ảnh</p>
+        <h2 data-i18n="galleryTitle">Thư viện ảnh</h2>
+      </div>
+      <div class="gallery">
+        <figure class="g1"><span>AMSTERDAM</span></figure>
+        <figure class="g2"><span>TULIPS</span></figure>
+        <figure class="g3"><span>KINDERDIJK</span></figure>
+        <figure class="g4"><span>MARKET</span></figure>
+      </div>
+    </section>
+
+    <section id="poster" class="section poster-section">
+      <div class="poster-copy">
+        <p class="kicker" data-i18n="posterKicker">Thiết kế đồ họa AI</p>
+        <h2 data-i18n="posterTitle">Áp phích hành trình</h2>
+        <p data-i18n="posterDesc">Một poster lấy cảm hứng từ màu cam, xanh Delft và hình cắt sắc nét của Hà Lan.</p>
+        <a class="cta darkcta" href="assets/netherlands-poster.svg" download data-i18n="downloadPoster">Tải áp phích SVG</a>
+      </div>
+      <div class="poster-frame">
+        <img src="assets/netherlands-poster.svg" alt="Áp phích du lịch văn hóa Hà Lan">
+      </div>
+    </section>
+
+    <section id="video" class="section peach">
+      <div class="section-heading">
+        <p class="kicker" data-i18n="videoKicker">Video ngắn 60 giây</p>
+        <h2 data-i18n="videoTitle">Hà Lan qua một chuyến đi</h3>
+      </div>
+      <div class="video-layout">
+        <div class="video-player">
+          <div id="videoStage" class="video-stage">
+            <div class="stage-sun"></div><div class="stage-mill">⛯</div><div class="stage-houses">♜ &nbsp; ♜ &nbsp; ♜</div>
+          </div>
+          <div class="subtitle" id="subtitle">Hà Lan — nơi lịch sử gặp tương lai.</div>
+          <button id="videoPlay" class="play-button" aria-label="Phát video">▶</button>
+        </div>
+        <div class="prompt-box">
+          <h3 data-i18n="videoPromptTitle">Prompt tạo kịch bản & giọng đọc</h3>
+          <p class="prompt" data-i18n="videoPrompt">Viết một kịch bản du lịch 60 giây giới thiệu Hà Lan. Giọng kể ấm áp, rõ ràng. Mỗi cảnh 5–7 giây: kênh đào Amsterdam, hoa tulip, cối xay gió Kinderdijk, ẩm thực. Thêm phụ đề Việt–Anh–Trung phồn thể.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="games" class="section">
+      <div class="section-heading">
+        <p class="kicker" data-i18n="gameKicker">Học mà chơi</p>
+        <h2 data-i18n="gameTitle">Hai trò chơi khám phá Hà Lan</h2>
+      </div>
+      <div class="game-grid">
+        <article class="game-card">
+          <h3 data-i18n="memoryTitle">1. Ghép đôi biểu tượng</h3>
+          <p data-i18n="memoryDesc">Tìm các cặp biểu tượng văn hóa Hà Lan.</p>
+          <div id="memoryGame" class="memory-game"></div>
+          <button id="memoryReset" class="small-button" data-i18n="reset">Chơi lại</button>
+        </article>
+        <article class="game-card">
+          <h3 data-i18n="quizTitle">2. Đố vui Hà Lan</h3>
+          <p id="quizQuestion"></p>
+          <div id="quizOptions" class="quiz-options"></div>
+          <p id="quizResult" class="quiz-result"></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="tour" class="section blue">
+      <div class="section-heading">
+        <p class="kicker" data-i18n="tourKicker">Bắt đầu chuyến đi</p>
+        <h2 data-i18n="tourTitle">Lịch trình tham quan gợi ý</h2>
+      </div>
+      <div class="itinerary">
+        <article><span>DAY 01</span><h3 data-i18n="day1">Amsterdam cổ kính</h3><p data-i18n="day1d">Kênh đào • Rijksmuseum • Jordaan</p></article>
+        <article><span>DAY 02</span><h3 data-i18n="day2">Sắc màu Hà Lan</h3><p data-i18n="day2d">Keukenhof • Leiden • Delft</p></article>
+        <article><span>DAY 03</span><h3 data-i18n="day3">Vùng đất nước</h3><p data-i18n="day3d">Kinderdijk • Utrecht • Markthal</p></article>
+      </div>
+    </section>
+
+    <section id="map" class="section">
+      <div class="split map-layout">
+        <div>
+          <p class="kicker" data-i18n="mapKicker">Vị trí của Hà Lan</p>
+          <h2 data-i18n="mapTitle">Từ Amsterdam đến Rotterdam</h2>
+          <p data-i18n="mapDesc">Mạng lưới tàu và xe đạp kết nối các thành phố gọn gàng — phù hợp cho chuyến đi 3–5 ngày.</p>
+        </div>
+        <div class="netherlands-map" aria-label="Sơ đồ du lịch Hà Lan">
+          <svg viewBox="0 0 500 380" role="img" aria-label="Amsterdam, Rotterdam, Utrecht, Delft và Kinderdijk">
+            <path d="M355 18 C395 75 410 130 372 180 C335 230 350 300 300 355 C240 342 180 320 120 270 C70 225 55 175 78 120 C112 45 250 10 355 18Z" fill="#f7f0df" stroke="#ef6a43" stroke-width="5"/>
+            <path d="M95 250 C180 220 270 230 360 180" fill="none" stroke="#77b9be" stroke-width="12"/>
+            <g class="map-point" transform="translate(205 74)"><circle r="9"/><text x="15" y="5">Amsterdam</text></g>
+            <g class="map-point" transform="translate(213 190)"><circle r="9"/><text x="15" y="5">Utrecht</text></g>
+            <g class="map-point" transform="translate(158 265)"><circle r="9"/><text x="-75" y="5">Rotterdam</text></g>
+            <g class="map-point" transform="translate(128 215)"><circle r="9"/><text x="-58" y="-10">Delft</text></g>
+            <g class="map-point" transform="translate(178 300)"><circle r="9"/><text x="-65" y="24">Kinderdijk</text></g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="presentation" class="section dark presentation">
+      <div>
+        <p class="kicker" data-i18n="presentationKicker">Bộ dự án & trình bày</p>
+        <h2 data-i18n="presentationTitle">Từ ý tưởng đến công chúng</h2>
+      </div>
+      <div class="presentation-grid">
+        <article><h3 data-i18n="whyChoose">Tại sao chọn Hà Lan?</h3><p data-i18n="whyChooseText">Hà Lan sở hữu di sản có cấu trúc, tư duy sáng tạo và mẫu phát triển du lịch bền vững — dễ dàng trình bày bằng hình ảnh, dữ liệu và trải nghiệm tương tác.</p></article>
+        <article><h3 data-i18n="aiTools">Công cụ AI đã sử dụng</h3><p>Claude — website; ChatGPT — hình ảnh; UtilLab — giọng nói & phụ đề; GitHub — lưu trữ công khai.</p></article>
+        <article><h3 data-i18n="aiLesson">Vận dụng môn AI</h3><p data-i18n="aiLessonText">Lập prompt, tạo nội dung đa phương thức, tư duy thuật toán cho trò chơi, thiết kế tương tác và đánh giá chất lượng kết quả AI.</p></article>
+        <article><h3 data-i18n="promptsTitle">Prompt cho từng nội dung</h3><details><summary data-i18n="viewPrompts">Xem các prompt</summary><div class="prompts">
+          <b>Website:</b> <code>Tạo cấu trúc website du lịch văn hóa Hà Lan, hiện đại, responsive, ba ngôn ngữ Việt–Anh–Trung phồn thể.</code>
+          <b>Hình ảnh:</b> <code>Phong cách minh họa vector, màu Delft blue và orange, hoa tulip, cối xay gió, kênh đào, tỷ lệ poster 3:4.</code>
+          <b>Video:</b> <code>Vận động cảnh chậm 60 giây, ánh sáng hoàng hôn ấm, nhịp kể du lịch 120 từ/phút, phụ đề đồng bộ.</code>
+          <b>Trò chơi:</b> <code>Tạo lối chơi ghép đôi và quiz bằng JavaScript, câu hỏi bám văn hóa Hà Lan, phản hồi ngay, có nút chơi lại.</code>
+        </div></details></article>
+      </div>
+      <a class="cta" href="presentation/Ha-Lan-Van-Hoa.pptx" download data-i18n="downloadPpt">Tải bài trình bày PPT</a>
+    </section>
+  </main>
+
+  <footer>
+    <div><span class="brand-mark">NL</span><b data-i18n="brand">Hà Lan Vàng</b></div>
+    <p data-i18n="footer">Sản phẩm dự án du lịch văn hóa • Văn bản, hình ảnh, giọng nói và website được hỗ trợ bởi AI</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

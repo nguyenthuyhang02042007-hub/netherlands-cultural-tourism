@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <rect width="900" height="1200" fill="#f5c94b"/>
+  <rect x="55" y="55" width="790" height="1090" fill="#f7f0df" stroke="#173e4e" stroke-width="10"/>
+  <text x="450" y="150" text-anchor="middle" fill="#173e4e" font-family="Georgia" font-size="38" letter-spacing="8">CULTURAL JOURNEY</text>
+  <text x="450" y="260" text-anchor="middle" fill="#ef6a43" font-family="Georgia" font-size="112" font-weight="bold">HÀ LAN</text>
+  <text x="450" y="310" text-anchor="middle" fill="#173e4e" font-family="Arial" font-size="28" letter-spacing="5">THE NETHERLANDS</text>
+  <circle cx="450" cy="595" r="230" fill="#a8cbd0"/>
+  <path d="M450 370 L600 570 L520 570 L520 790 L380 790 L380 570 L300 570 Z" fill="#dfe6b9"/>
+  <g fill="#ef6a43"><circle cx="390" cy="540" r="65"/><circle cx="510" cy="540" r="65"/><circle cx="450" cy="470" r="68"/></g>
+  <g fill="#173e4e"><path d="M450 430 L455 610 L445 610Z"/><path d="M410 520 L420 520 L530 610 L520 620Z"/><path d="M490 520 L480 520 L370 610 L380 620Z"/></g>
+  <rect x="170" y="790" width="560" height="120" rx="5" fill="#173e4e"/>
+  <g fill="#f7f0df" font-family="Arial" font-size="24" font-weight="bold" text-anchor="middle">
+    <text x="280" y="840">KÊNH ĐÀO</text><text x="450" y="840">HOA TUY LIP</text><text x="620" y="840">CỐI XAY GIÓ</text>
+  </g>
+  <g fill="#77b9be"><circle cx="280" cy="895" r="8"/><circle cx="450" cy="895" r="8"/><circle cx="620" cy="895" r="8"/></g>
+  <text x="450" y="1030" text-anchor="middle" fill="#173e4e" font-family="Georgia" font-size="25" font-style="italic">Khám phá di sản • Vị giác • Sáng tạo</text>
+</svg>
